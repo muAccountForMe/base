@@ -1,4 +1,4 @@
-from Mmoduls.init_client_seseion import *
+from scripts.init_client_seseion import *
 import asyncio
 import sys
 import re
@@ -10,6 +10,3 @@ async def get_code ( phone ):
       md = mess[0].date
       return { f"{md.month}.{md.day} {md.hour}:{md.minute}:{md.second}" : f"{match.group(1):^9}" }
     else: "NOT FOUND CODE"
-
-
-
